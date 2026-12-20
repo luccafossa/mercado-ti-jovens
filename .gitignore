@@ -1,0 +1,7 @@
+dados/
+*.7z
+*.txt
+!requirements.txt
+.duckdb_history
+*.duckdb
+*.duckdb.wal
