@@ -1,0 +1,6 @@
+regra,linhas
+Admissões (lista estrita),98145
+Corte: intermitente ou parcial,1030
+"Corte: salário < R$ 759 (0,5 SM)",798
+Corte: salário > P99 (R$ 18000),1017
+Base final de salário,90711
