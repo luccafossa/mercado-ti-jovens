@@ -115,3 +115,5 @@ powerbi/   painel (.pbix) e versão em PDF
 
 ## Ferramentas
 SQL (DuckDB) · Power BI (DAX) · PowerShell · Git
+
+O código SQL foi escrito com apoio de IA e revisado por mim; o painel no Power BI foi montado por mim.
