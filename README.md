@@ -8,6 +8,8 @@ movimentações** tratadas em **SQL (DuckDB)** e painel interativo em **Power BI
 ![Visão geral](imagens/pagina1.png)
 ![Detalhes](imagens/pagina2.png)
 
+📄 [Painel completo em PDF](powerbi/mercado_ti_jovens.pdf) · 📊 [Arquivo do Power BI](powerbi/mercado_ti_jovens.pbix)
+
 ---
 
 ## Principais descobertas
@@ -102,13 +104,13 @@ Depois abra `powerbi/mercado_ti_jovens.pbix`.
 
 ## Estrutura
 ```
-scripts/   baixar_dados.ps1, rodar_pipeline.ps1
+scripts/   baixar_dados.ps1, rodar_pipeline.ps1, pdf_para_png.ps1
 sql/       01_dimensoes.sql   → tabelas de códigos + listas de TI
            02_carga.sql       → (MOV + FOR) − EXC, tipagem, Parquet
            03_ti_jovens.sql   → recorte, limpeza de salário, agregações
            testes/            → regras do projeto verificadas a cada execução
 saidas/    fato_ti_jovens.parquet (base do Power BI) + CSVs agregados
-powerbi/   painel (.pbix)
+powerbi/   painel (.pbix) e versão em PDF
 ```
 
 ## Ferramentas
